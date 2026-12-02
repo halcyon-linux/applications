@@ -4,11 +4,13 @@
 %global _build_id_links none
 %global __os_install_post %{nil}
 %global __provides_exclude_from ^/opt/Paseo/
-%global __requires_exclude ^libffmpeg[.]so|^libvulkan[.]so[.]1|^libEGL[.]so|^libGLESv2[.]so|^libvk_swiftshader[.]so
+# Exclude unused musl prebuilds from automatic ELF dependency scanning.
+%global __requires_exclude_from ^/opt/Paseo/.*[.]musl[.]node$
+%global __requires_exclude ^libffmpeg[.]so|^libvulkan[.]so[.]1|^libEGL[.]so|^libGLESv2[.]so|^libvk_swiftshader[.]so|^libonnxruntime[.]so|^libsherpa-onnx-c-api[.]so
 
 Name:           paseo
 Version:        0.18.2
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Desktop workspace for coding agents with remote access
 License:        Apache-2.0
 URL:            https://paseo.sh/
@@ -76,5 +78,8 @@ test ! -e %{buildroot}/opt/Paseo/resources/app-update.yml
 %license %{_licensedir}/%{name}/LICENSE
 
 %changelog
+* Thu Dec 03 2026 halcyon-linux <aahsnr041@proton.me> - 0.18.2-2
+- Exclude bundled ONNX/Sherpa libraries and unused musl prebuilds from automatic Requires
+
 * Sat Nov 28 2026 halcyon-linux <aahsnr041@proton.me> - 0.18.1-1
 - Rewrap the official desktop RPM with bundled CLI and automatic stable updates

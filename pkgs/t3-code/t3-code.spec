@@ -4,11 +4,13 @@
 %global _build_id_links none
 %global __os_install_post %{nil}
 %global __provides_exclude_from ^%{_libdir}/t3-code/
-%global __requires_exclude ^libffmpeg[.]so|^libvulkan[.]so[.]1|^libEGL[.]so|^libGLESv2[.]so|^libvk_swiftshader[.]so
+# Exclude unused ARM64 and musl prebuilds from automatic ELF dependency scanning.
+%global __requires_exclude_from ^%{_libdir}/t3-code/.*(/linux-arm64/|linux-x64-musl/|/musl_x64/)
+%global __requires_exclude ^libffmpeg[.]so|^libvulkan[.]so[.]1|^libEGL[.]so|^libGLESv2[.]so|^libvk_swiftshader[.]so|^libggml(-base)?[.]so
 
 Name:           t3-code
 Version:        0.1.13
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Desktop control plane for coding agents
 License:        MIT
 URL:            https://t3.codes/
@@ -74,6 +76,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_metainfodir}/com.t3tools.t3
 %license %{_licensedir}/%{name}/LICENSE
 
 %changelog
+* Thu Dec 03 2026 halcyon-linux <aahsnr041@proton.me> - 0.1.13-3
+- Exclude unused ARM64/musl prebuilds and bundled libggml libraries from automatic Requires
+
 * Sat Nov 28 2026 halcyon-linux <aahsnr041@proton.me> - 0.1.13-2
 - Remove the invalid upstream stock-icon declaration from AppStream metadata
 
