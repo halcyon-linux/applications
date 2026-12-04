@@ -1,5 +1,5 @@
 # Rewrap the official RPM and keep its resource-relative CLI layout intact.
-%global digest 34dc99e32da4cf85a0a4007455b8ab568b15d0b8ff29813833b0019dcbd1e7ed
+%global digest f554fa3296bc276be6f510ef4f5e675a5426fb145fd8193eeda2c77f3a7b2724
 %global debug_package %{nil}
 %global _build_id_links none
 %global __os_install_post %{nil}
@@ -9,8 +9,8 @@
 %global __requires_exclude ^libffmpeg[.]so|^libvulkan[.]so[.]1|^libEGL[.]so|^libGLESv2[.]so|^libvk_swiftshader[.]so|^libonnxruntime[.]so|^libsherpa-onnx-c-api[.]so
 
 Name:           paseo
-Version:        0.18.2
-Release:        2%{?dist}
+Version:        0.19.1
+Release:        1%{?dist}
 Summary:        Desktop workspace for coding agents with remote access
 License:        Apache-2.0
 URL:            https://paseo.sh/
