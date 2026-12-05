@@ -10,11 +10,11 @@
 
 Name:           antigravity
 Version:        2.38.0
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        Google's agentic desktop workspace
 License:        LicenseRef-Proprietary
 URL:            https://antigravity.google/product/antigravity-2
-%global build_id 6251994718011392
+%global build_id 4725664708952064
 #!RemoteAsset
 Source0:        https://storage.googleapis.com/antigravity-public/antigravity-hub/%{version}-%{build_id}/linux-x64/Antigravity.tar.gz
 Source1:        antigravity.desktop

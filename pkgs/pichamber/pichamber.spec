@@ -8,8 +8,8 @@
 %global __requires_exclude ^libffmpeg[.]so|^libvulkan[.]so[.]1|^libEGL[.]so|^libGLESv2[.]so|^libvk_swiftshader[.]so|^libonnxruntime[.]so|^libsherpa-onnx-c-api[.]so
 
 Name:           pichamber
-Version:        1.0.7
-Release:        2%{?dist}
+Version:        1.1.0
+Release:        1%{?dist}
 Summary:        Desktop workspace for Pi Coding Agent
 License:        MIT
 URL:            https://github.com/RyderAsKing/PiChamber
