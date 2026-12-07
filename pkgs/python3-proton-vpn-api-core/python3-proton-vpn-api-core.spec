@@ -18,7 +18,7 @@
 %global             __os_install_post %{nil}
 ExclusiveArch:      x86_64
 Name:               python3-proton-vpn-api-core
-Version:            6.2.0
+Version:            6.3.0
 Release:            1%{?dist}
 Summary:            Proton VPN API facade with the integrated NetworkManager backend and Rust services
 License:            GPL-3.0-or-later
