@@ -6,12 +6,12 @@
 %global __requires_exclude ^libffmpeg[.]so|^libcurl[.]so[.]4[(]CURL_OPENSSL_4[)][(]64bit[)]$
 # The vendor's Debian curl symbol namespace is absent from Fedora's libcurl.
 # Keep the unversioned libcurl requirement and the system library dependency.
-%global build_id 4671306730438656
-%global digest f0193df2558e35ff98fafe829a5c318a1ae0957942343597eb9f97098e276b23
+%global build_id 5643617398816768
+%global digest f95d60362a342e7a19186825b4dde57d5031eb9d1c820519a967ed2fc824d09d
 
 Name:           antigravity-ide
-Version:        2.9.0
-Release:        2%{?dist}
+Version:        2.10.0
+Release:        1%{?dist}
 Summary:        Google's agentic integrated development environment
 License:        LicenseRef-Proprietary
 URL:            https://antigravity.google/product/antigravity-ide

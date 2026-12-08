@@ -1,5 +1,5 @@
 # Rewrap the official desktop AppImage with package-manager-owned updates.
-%global digest a13648ef0d9298cc6b5d53f4768105750dc089f4a38a78ea27bfa8e48ade7a45
+%global digest ae074f49116a0312f14274bbed140e36e91fd1fb4d3ff68795970fe9c27333a9
 %global debug_package %{nil}
 %global _build_id_links none
 %global __os_install_post %{nil}
@@ -9,7 +9,7 @@
 %global __requires_exclude ^libffmpeg[.]so|^libvulkan[.]so[.]1|^libEGL[.]so|^libGLESv2[.]so|^libvk_swiftshader[.]so|^libggml(-base)?[.]so
 
 Name:           t3-code
-Version:        0.1.14
+Version:        0.1.15
 Release:        1%{?dist}
 Summary:        Desktop control plane for coding agents
 License:        MIT
