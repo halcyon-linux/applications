@@ -9,7 +9,7 @@
 %global _build_id_links none
 
 Name:           openchamber
-Version:        2.9.0
+Version:        2.9.1
 Release:        1%{?dist}
 Summary:        Agentic Development Environment based on OpenCode AI agent
 License:        MIT

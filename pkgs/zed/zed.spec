@@ -16,7 +16,7 @@
 %global __provides_exclude_from ^%{_libdir}/zed[.]app/
 
 Name:               zed
-Version:            1.31.0
+Version:            1.32.0
 Release:            1%{?dist}
 Summary:            A high-performance, multiplayer code editor
 License:            Apache-2.0 AND GPL-3.0-or-later
