@@ -1,7 +1,7 @@
 # Vendor rewrap of OpenWork's public Electron Linux x64 release archive.
 # The updater feed pins the release asset digest; disable the in-app updater
 # so package updates remain owned by dnf.
-%global             digest ed9a2320cbd73fdd9afb2985118f2658dcdfe073d0fad5cbf0a3d5218e4f286a
+%global             digest 63fa93ea829b29a36c70e2de4a4f6824c14b9982b4a03bcbb7a4f9454f39943e
 %global             debug_package %{nil}
 %global _build_id_links none
 %global             __os_install_post %{nil}
@@ -11,7 +11,7 @@
 %global __requires_exclude ^libffmpeg[.]so|^libvulkan[.]so[.]1|^libEGL[.]so|^libGLESv2[.]so|^libvk_swiftshader[.]so|^libc[.]musl|^ld-linux-aarch64
 
 Name:           openwork
-Version:        0.18.79
+Version:        0.18.81
 Release:        1%{?dist}
 Summary:        Open-source AI agent desktop workspace
 License:        MIT
