@@ -47,10 +47,10 @@
 %global __requires_exclude ^libffmpeg[.]so|^libvulkan[.]so[.]1|^libvk_swiftshader[.]so
 
 # Pinned by the sweep from the apt Packages index; 'none' skips the check.
-%global digest fc80a4bbbdc1ad98290f1969619321b54faf19d309dbd1ec4996f17d528f464c
+%global digest ddd61c133cdafbc7b025a6ef030efe71c2fc99fb78bab394f346dba8a4a686a5
 
 Name:           claude-desktop
-Version:        19.39161.1
+Version:        19.39161.4
 Release:        1%{?dist}
 Summary:        Official Claude AI desktop app — Chat, Cowork, and Claude Code
 License:        LicenseRef-Proprietary
