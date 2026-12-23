@@ -1,5 +1,5 @@
 # Rewrap the official RPM and keep its resource-relative CLI layout intact.
-%global digest 5a4621d9849840a487c70a4829c64ae97842e5954076ae4119cb033d6ffc938c
+%global digest 46b6f200e7c198962e528105adedd58afb6c543ced8065129ef3563ead8d6354
 %global debug_package %{nil}
 %global _build_id_links none
 %global __os_install_post %{nil}
@@ -9,7 +9,7 @@
 %global __requires_exclude ^libffmpeg[.]so|^libvulkan[.]so[.]1|^libEGL[.]so|^libGLESv2[.]so|^libvk_swiftshader[.]so|^libonnxruntime[.]so|^libsherpa-onnx-c-api[.]so
 
 Name:           paseo
-Version:        0.22.3
+Version:        0.22.4
 Release:        1%{?dist}
 Summary:        Desktop workspace for coding agents with remote access
 License:        Apache-2.0

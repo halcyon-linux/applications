@@ -23,14 +23,14 @@
 %define __requires_exclude ^(%(ls %{buildroot}%{_libdir}/appflowy/lib | grep '^lib' | sed -E 's/[.]so.*//; s/[.]/[.]/g' | sort -u | paste -sd'|'))[.]so
 
 Name:           appflowy
-Version:        0.15.3
+Version:        0.16.0
 Release:        1%{?dist}
 Summary:        AppFlowy — open-source Notion alternative for notes and project management
 License:        AGPL-3.0-only
 URL:            https://www.appflowy.io/
 # The RPM sha256 digest is pinned by the sweep (or 'none' when upstream
 # publishes no digest). Verified in %%prep.
-%global digest af7cf589a3ccd12fee117a6bb7db28c342442b5309afbc31104e423eb6400118
+%global digest 6610b2efcd98c7f0bc4523ac73db0c226a7c5d08495a8049d9e7dc20bae6e06d
 Source0:        https://github.com/AppFlowy-IO/AppFlowy/releases/download/%{version}/AppFlowy-%{version}-linux-x86_64.rpm
 Source1:        https://raw.githubusercontent.com/AppFlowy-IO/AppFlowy/%{version}/LICENSE
 
