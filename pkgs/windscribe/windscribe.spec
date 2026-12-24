@@ -2,7 +2,7 @@
 # update feed pins the stable GitHub release asset digest. Recreate package
 # identity and service lifecycle locally instead of running upstream scriptlets,
 # whose uninstall path deletes /etc/windscribe and /var/lib/windscribe.
-%global             digest d8582ef74165835fd18640490c52e256b02b0cca75c6b7e9d548987237edd990
+%global             digest 7a25c4fb4379b232af9698f323b276cae3cc776035edb431200322ff16d52c11
 %global             debug_package %{nil}
 %global _build_id_links none
 %global             __os_install_post %{nil}
@@ -10,7 +10,7 @@
 %global __requires_exclude ^libcrypto[.]so[.]4|^libssl[.]so[.]4|^libwsnet[.]so
 
 Name:               windscribe
-Version:            2.25.8
+Version:            2.26.9
 Release:            1%{?dist}
 Summary:            Windscribe VPN desktop client
 License:            GPL-2.0-only
