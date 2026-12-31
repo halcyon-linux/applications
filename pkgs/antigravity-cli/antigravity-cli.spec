@@ -5,13 +5,13 @@
 # There is no first-party version feed (the download URL embeds a
 # non-derivable build id); the sweep reads pkgver off the AUR PKGBUILD.
 Name:           antigravity-cli
-Version:        1.6.5
+Version:        1.6.6
 Release:        1%{?dist}
 Summary:        Google's agentic development platform (CLI companion)
 License:        LicenseRef-Proprietary
 URL:            https://antigravity.google/product/antigravity-cli
 # Google's per-release build id in the download URL
-%global cli_build 6320729260687360
+%global cli_build 5246849309868032
 #!RemoteAsset
 Source0:        https://storage.googleapis.com/antigravity-public/antigravity-cli/%{version}-%{cli_build}/linux-x64/cli_linux_x64.tar.gz
 Source1:        LICENSE
